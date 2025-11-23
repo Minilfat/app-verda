@@ -44,7 +44,7 @@ export function TableRow({ cells, details, expanded, toggleExpanded, id }: Table
 
         {cells.map((cell, i) => (
           <td key={`${id}-row-${i}-cell`}>
-            <span>{cell.column}</span>
+            <span className={styles['column-header']}>{cell.column}</span>
             {cell.content}
           </td>
         ))}

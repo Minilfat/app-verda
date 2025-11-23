@@ -31,3 +31,13 @@
   border-top-right-radius: var(--border-radius);
   border-bottom-right-radius: var(--border-radius);
 }
+
+@media screen and (max-width: 1024px) {
+  .header-row {
+    display: none;
+  }
+
+  .separator:first-of-type {
+    display: none;
+  }
+}
