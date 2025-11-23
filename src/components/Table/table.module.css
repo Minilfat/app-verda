@@ -1,0 +1,33 @@
+.table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: separate;
+}
+
+.separator tr td {
+  height: var(--space-m);
+}
+
+.header-row th {
+  text-align: left;
+  cursor: pointer;
+  background-color: var(--grey-1);
+  padding: var(--space-s);
+  font-size: var(--font-size-m);
+  line-height: var(--line-height-m);
+  font-weight: 500;
+}
+
+.header-row th:hover {
+  background-color: var(--grey-2);
+}
+
+.header-row th:first-child {
+  border-top-left-radius: var(--border-radius);
+  border-bottom-left-radius: var(--border-radius);
+}
+
+.header-row th:last-child {
+  border-top-right-radius: var(--border-radius);
+  border-bottom-right-radius: var(--border-radius);
+}
