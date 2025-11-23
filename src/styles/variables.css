@@ -1,0 +1,29 @@
+:root {
+  --font-size-s: 0.75rem;
+  --font-size-m: 1rem;
+  --font-size-l: 1.5rem;
+
+  --line-height-s: 1.333;
+  --line-height-m: 1.375;
+  --line-height-l: 1.25;
+
+  --font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  --black: hsl(228, 7%, 14%);
+  --white: hsl(0, 0%, 100%);
+  --grey-1: hsl(0, 0%, 97%);
+  --grey-2: hsl(0, 0%, 93%);
+  --grey-3: hsl(220, 2%, 64%);
+  --outline: hsl(210, 100%, 53%);
+
+  --border-radius: var(--space-xs);
+
+  --space-xxs: 0.25em;
+  --space-xs: 0.5em;
+  --space-s: 0.75em;
+  --space-m: 1em;
+  --space-l: 1.25em;
+  --space-xl: 1.5em;
+  --space-2xl: 1.75em;
+  --space-3xl: 2em;
+}

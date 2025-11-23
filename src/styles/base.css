@@ -1,0 +1,7 @@
+@layer base {
+  body {
+    margin: 0;
+    font-family: var(--font-family);
+    font-weight: 400;
+  }
+}
