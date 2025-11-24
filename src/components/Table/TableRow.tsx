@@ -34,6 +34,7 @@ export function TableRow({ cells, details, expanded, toggleExpanded, id }: Table
         <td>
           <button
             aria-expanded={expanded}
+            aria-label={`Toggle row ${id}`}
             aria-controls={`${id}-details`}
             onClick={handleOnClick}
             className={styles['row-toggle']}
