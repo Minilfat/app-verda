@@ -1,0 +1,15 @@
+{
+  "id": "dpdKhiABdpMzE2Mg",
+  "name": "OpenAI account",
+  "type": "openAiApi",
+  "data": {
+    "apiKey": ""
+  },
+  "ownedBy": {
+    "type": "personal",
+    "projectId": "xN7p9y4ef0Ech66Q",
+    "projectName": "Ilfat Mindubaev <ilfat.mindubaev@n8n.io>",
+    "personalEmail": "ilfat.mindubaev@n8n.io"
+  },
+  "isGlobal": false
+}

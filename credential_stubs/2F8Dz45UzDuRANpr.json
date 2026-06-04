@@ -1,0 +1,15 @@
+{
+  "id": "2F8Dz45UzDuRANpr",
+  "name": "Telegram account",
+  "type": "telegramApi",
+  "data": {
+    "accessToken": ""
+  },
+  "ownedBy": {
+    "type": "personal",
+    "projectId": "xN7p9y4ef0Ech66Q",
+    "projectName": "Ilfat Mindubaev <ilfat.mindubaev@n8n.io>",
+    "personalEmail": "ilfat.mindubaev@n8n.io"
+  },
+  "isGlobal": false
+}

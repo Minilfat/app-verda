@@ -1,0 +1,20 @@
+{
+  "id": "QlFUVHVp8U4yRax9",
+  "name": "test wf",
+  "nodes": [],
+  "connections": {},
+  "settings": {
+    "redactionPolicy": "all"
+  },
+  "triggerCount": 0,
+  "versionId": "9a00fcca-3743-4f76-a48d-12a116fe2b9e",
+  "owner": {
+    "type": "personal",
+    "projectId": "xN7p9y4ef0Ech66Q",
+    "projectName": "Ilfat Mindubaev <ilfat.mindubaev@n8n.io>",
+    "personalEmail": "ilfat.mindubaev@n8n.io"
+  },
+  "parentFolderId": null,
+  "isArchived": false,
+  "nodeGroups": []
+}
