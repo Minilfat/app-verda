@@ -4,7 +4,7 @@
   "nodes": [],
   "connections": {},
   "settings": {
-    "redactionPolicy": "all"
+    "redactionPolicy": "none"
   },
   "triggerCount": 0,
   "versionId": "9a00fcca-3743-4f76-a48d-12a116fe2b9e",
